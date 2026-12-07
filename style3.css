@@ -1,0 +1,92 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4facfe, #6a5acd);
+  display: flex;
+  justify-content: center;
+  padding: 24px 12px;
+  color: #1f2937;
+}
+
+.app {
+  width: 100%;
+  max-width: 560px;
+}
+
+h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.search { display: flex; gap: 8px; margin-bottom: 12px; }
+
+.search input {
+  flex: 1;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #111827;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.search button:hover { background: #374151; }
+
+.status { color: #fff; text-align: center; min-height: 1.4em; margin-bottom: 8px; }
+.status.error { color: #ffd6d6; font-weight: 600; }
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.current-top { display: flex; justify-content: space-between; align-items: center; }
+.current-top p { color: #6b7280; font-size: 0.9rem; }
+.icon { font-size: 3.4rem; }
+
+.temp { font-size: 3.6rem; font-weight: 700; margin: 8px 0 0; }
+.desc { font-size: 1.1rem; color: #4b5563; margin-bottom: 16px; }
+
+.details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.details div {
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+.details span { display: block; font-size: 0.75rem; color: #6b7280; }
+
+#forecast-wrap h3 { color: #fff; margin: 20px 0 10px; }
+
+.forecast { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; }
+.day {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+}
+.day .name { font-weight: 600; }
+.day .emoji { font-size: 1.8rem; margin: 6px 0; }
+.day .range { font-size: 0.85rem; color: #4b5563; }
+
+footer { color: #fff; text-align: center; margin-top: 22px; font-size: 0.8rem; }
+footer a { color: #fff; }
+
+.hidden { display: none; }
+
+@media (max-width: 420px) {
+  .temp { font-size: 3rem; }
+}
